@@ -1,18 +1,33 @@
 # 灵感炼金士 - 多Agent创意孵化系统
 
-一个专为独立游戏开发者与小说作者设计的AI辅助创作工具,通过多Agent协作从单一核心意象生成高一致性的世界观与叙事蓝图。
+<div align="center">
 
-## 核心特性
+![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.136-green.svg)
+![React](https://img.shields.io/badge/React-18.2-61dafb.svg)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-- **长链推理**: 将核心意象拆解为6个维度(时间线、势力、技术、社会、资源、冲突)进行系统化推演
-- **多Agent协作**: 5个专业Agent各司其职
-  - 世界观Agent: 基于物理/社会规则生成底层约束
-  - 人物Agent: 依据MBTI与大五人格模型推演角色决策
-  - 矛盾Agent: 主动注入不可调和的两难困境
-  - 评审Agent: 一致性校验与反事实追问
-  - 主控Agent: 协调全局工作流
-- **交互式可视化**: D3.js力导向图展示叙事图谱,支持拖拽、缩放和冲突热力图
-- **模拟LLM模式**: 开箱即用,无需API密钥,后续可无缝接入真实LLM
+**一个专为独立游戏开发者与小说作者设计的AI辅助创作工具**
+
+通过多Agent协作从单一核心意象生成高一致性的世界观与叙事蓝图
+
+[快速开始](#快速开始) • [文档](QUICKSTART.md) • [示例](examples/wasteland_library.json) • [报告问题](../../issues)
+
+</div>
+
+---
+
+## 🎯 核心特性
+
+- **🧠 长链推理**: 将核心意象拆解为6个维度(时间线、势力、技术、社会、资源、冲突)进行系统化推演
+- **🤖 多Agent协作**: 5个专业Agent各司其职
+  - 🔮 世界观Agent: 基于物理/社会规则生成底层约束
+  - 👤 人物Agent: 依据MBTI与大五人格模型推演角色决策
+  - ⚔️ 矛盾Agent: 主动注入不可调和的两难困境
+  - ✅ 评审Agent: 一致性校验与反事实追问
+  - 🎭 主控Agent: 协调全局工作流
+- **📊 交互式可视化**: D3.js力导向图展示叙事图谱,支持拖拽、缩放和冲突热力图
+- **🔌 模拟LLM模式**: 开箱即用,无需API密钥,后续可无缝接入真实LLM
 
 ## 快速开始
 
