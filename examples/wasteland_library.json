@@ -1,0 +1,128 @@
+{
+  "graph_id": "graph_example_001",
+  "core_concept": "废土上的最后一座图书馆",
+  "nodes": [
+    {
+      "id": "node_world_001",
+      "type": "world_state",
+      "title": "世界: 废土上的最后一座图书馆",
+      "content": {
+        "environment": {
+          "climate": "极端干燥,昼夜温差大",
+          "geography": "荒漠化平原,零星绿洲",
+          "ecology": "耐旱植物,变异生物"
+        },
+        "resources": {
+          "water": "极度稀缺,由势力控制",
+          "fuel": "依赖旧时代储备",
+          "knowledge": "纸质书籍成为战略物资"
+        },
+        "technology_level": "后启示录混合技术",
+        "social_structure": {
+          "power": "图书管理员阶层掌握话语权",
+          "law": "以物易物的契约法则",
+          "taboo": "禁止私自复制知识"
+        }
+      },
+      "metadata": {
+        "consistency_score": 0.85
+      }
+    },
+    {
+      "id": "node_char_001",
+      "type": "character",
+      "title": "艾琳·索恩",
+      "content": {
+        "character_id": "char_001",
+        "name": "艾琳·索恩",
+        "role": "protagonist",
+        "mbti": "INTJ",
+        "big_five": {
+          "openness": 0.8,
+          "conscientiousness": 0.9,
+          "extraversion": 0.3,
+          "agreeableness": 0.4,
+          "neuroticism": 0.6
+        },
+        "background": "前大学图书馆管理员,在大崩溃中失去了所有同事",
+        "core_motivation": "保存人类知识火种",
+        "stress_response": "理性化防御,倾向于控制而非合作",
+        "values": ["知识自由", "理性思考", "长期主义"]
+      },
+      "metadata": {
+        "role": "protagonist"
+      }
+    },
+    {
+      "id": "node_char_002",
+      "type": "character",
+      "title": "马库斯·雷耶斯",
+      "content": {
+        "character_id": "char_002",
+        "name": "马库斯·雷耶斯",
+        "role": "antagonist",
+        "mbti": "ESTJ",
+        "big_five": {
+          "openness": 0.3,
+          "conscientiousness": 0.8,
+          "extraversion": 0.7,
+          "agreeableness": 0.3,
+          "neuroticism": 0.4
+        },
+        "background": "废土军阀,认为知识应该为生存服务",
+        "core_motivation": "建立秩序与权力",
+        "stress_response": "变得独裁,忽视他人感受",
+        "values": ["实用主义", "强权即公理", "集体生存"]
+      },
+      "metadata": {
+        "role": "antagonist"
+      }
+    },
+    {
+      "id": "node_conf_001",
+      "type": "conflict",
+      "title": "必须烧毁藏书换取燃料,否则同伴会冻死...",
+      "content": {
+        "conflict_id": "conf_001",
+        "type": "moral_dilemma",
+        "description": "必须烧毁藏书换取燃料,否则同伴会冻死",
+        "stakes": {
+          "option_a": "烧毁100本孤本,全员存活",
+          "option_b": "保留知识,失去2名同伴"
+        },
+        "intensity": 8.5,
+        "resolution_impact": "永久改变主角的道德底线"
+      },
+      "metadata": {
+        "intensity": 8.5
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "node_world_001",
+      "target": "node_char_001",
+      "relationship": "influences",
+      "weight": 0.8,
+      "description": "世界观塑造角色"
+    },
+    {
+      "source": "node_world_001",
+      "target": "node_char_002",
+      "relationship": "influences",
+      "weight": 0.8,
+      "description": "世界观塑造角色"
+    },
+    {
+      "source": "node_conf_001",
+      "target": "node_char_001",
+      "relationship": "influences",
+      "weight": 0.85,
+      "description": "冲突影响角色"
+    }
+  ],
+  "characters": ["char_001", "char_002"],
+  "conflicts": ["conf_001"],
+  "consistency_score": 0.85,
+  "status": "completed"
+}
